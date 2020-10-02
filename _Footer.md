@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FOpenMP&psig=AOvVaw15mbpDXvmrK-qi0rcrA9RL&ust=1601760803903000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPjK4JDuluwCFQAAAAAdAAAAABAJ)
+![](/home/saul/Documents/Multiprocesadores/OpenMP_logo.png)
