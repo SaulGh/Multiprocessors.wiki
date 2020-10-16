@@ -1,1 +1,0 @@
-![](/home/saul/Documents/Multiprocesadores/OpenMP_logo.png)
