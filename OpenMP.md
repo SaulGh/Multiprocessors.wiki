@@ -38,5 +38,5 @@ $ gcc -fopenmp hello.c
 $ ./a.out
 ```
 El resultado obtenido ser algo como lo siguiente
-
+![](https://github.com/SaulGh/Multiprocessors/blob/main/screenshot1.png)
 Felicidades ya puedes empezar a programar usando OpenMP
