@@ -96,4 +96,4 @@ Y con las mimsas condiciones el tiempo obtenido fue:
 ```
 Tiempo: (0.003906) segundos
 ```
-Con esto nos podemos dar cuenta que al ser procesos tan pequeños los tiempos de procesamiento no cambian tanto, pero se puede ver que el método Unrolled and Jammed en algunos casos puede optimizar los tiempos de ejecución. Sin embargo, no siempre este tipo de métodos de optimización son útiles para nuestra aplicación. Asi que se deben de probar ambos metodos y ver cual se adapta mejor a las necesiadades del programador.
+Con esto nos podemos dar cuenta que al ser procesos tan pequeños los tiempos de procesamiento no cambian tanto, pero se puede ver que el método Unrolled and Jammed en algunos casos puede optimizar los tiempos de ejecución. Sin embargo, no siempre este tipo de métodos de optimización son útiles para nuestra aplicación. Asi que se deben de probar ambos metodos y ver cual se adapta mejor a las necesiadades del programador. Todos los códigos se encuentran en el área de códigos del repositorio.
