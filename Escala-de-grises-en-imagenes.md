@@ -42,7 +42,7 @@ En esta primera parte del código se obtiene la imagen, preferentemente se pide 
 ```
 Y en esta última parte del código ya es la que realiza la conversion de los datos de cada pixel utilizando una formula matemática para generar el valor numérico para el valor de esacala de grises. Las imagenes obtenidas son las siguientes:
 
-
+![](https://github.com/SaulGh/Multiprocessors/blob/main/sample.bmp)
 
 
 Para el compilador es fácil trabajar arreglos cunado son pocos elemntos, sin embargo cuando se trata de arreglos extensos de informacion es preferible utilizar el direccionamiento de memoria variable, esto tambien ayuda aoptimizar tiempos de procesamiento, sobre todo con imagenes como lo estamos utilizando en estos momentos. Por lo que se decidió hacer el mismo ejercicio de transformación de imagenes a escala de grises pero utilizando la función malloc. El programa queda de la siguiente forma:
@@ -102,4 +102,4 @@ Y el resultado obtenido es el siguiente:
 
 
 
-El uso de la función malloc ayudará en las futuras aplicaciones de programación paralela para el trabajo con imagenes.
+El uso de la función malloc ayudará en las futuras aplicaciones de programación paralela para el trabajo con imagenes. Todos los codigos, imagenes de prueba e imagenes resultantes se encuentran en la parte de código del repositorio.
