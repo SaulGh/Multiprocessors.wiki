@@ -14,7 +14,7 @@ Después de eso ahora si se instala la libreria de OpenMP, lo cual se hace con l
 ```ubunut
 $ sudo apt-get install libomp-dev
 ```
-Ahora para saber si la libreria se instaló correctamente se abre un archivo de con terminacion .c, ejemplo "hello.c", y copia el siguiente codigo de prueba:
+Ahora para saber si la libreria se instaló correctamente se abre un archivo de con terminacion .c, ejemplo "hello.c", y copia el siguiente codigo de prueba (el codigo también se puede encontrar y descargar en la parte de códigos del repositorio):
 ```C
 #include<stdio.h>
 #include "omp.h"
