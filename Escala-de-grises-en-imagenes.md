@@ -100,6 +100,6 @@ Posteriormente se asignan a las variables los valores del apuntador obtenido de 
 ```
 Y el resultado obtenido es el siguiente:
 
-
+![](https://github.com/SaulGh/Multiprocessors/blob/main/img3_dd.bmp)
 
 El uso de la función malloc ayudará en las futuras aplicaciones de programación paralela para el trabajo con imagenes. Todos los codigos, imagenes de prueba e imagenes resultantes se encuentran en la parte de código del repositorio.
