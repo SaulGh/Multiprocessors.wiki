@@ -37,6 +37,7 @@ Ahora, para compilar y correr este progama se necesitan las siguientes instrucci
 $ gcc -fopenmp hello.c
 $ ./a.out
 ```
-El resultado obtenido ser algo como lo siguiente
+El resultado obtenido ser algo como lo siguiente:
 ![](https://github.com/SaulGh/Multiprocessors/blob/main/screenshot1.png)
+
 Felicidades ya puedes empezar a programar usando OpenMP
